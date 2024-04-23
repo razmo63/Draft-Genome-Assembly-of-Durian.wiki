@@ -1,0 +1,38 @@
+## Quality Check with FastQC
+
+After conducting quality assessment using FastQC on the raw RNA-seq data for sample SRR6040095_scaffold_06, the data underwent trimming with Trimmomatic. Subsequently, a second FastQC analysis was performed to assess the impact of trimming on the data quality.
+
+The improvement in per base sequence quality, indicated by a shift towards higher quality scores, is evident in the FastQC report after trimming. This enhancement is visually represented by a transition of the quality score distribution plot from red (indicating poor quality) to green (indicating good quality) across the majority of bases. This shift towards higher quality scores reflects the successful removal of low-quality regions and adapter sequences during the trimming process, thereby enhancing the overall quality and reliability of the RNA-seq data.
+
+**RNAseq (SRR6040095_scaffold_06)**
+
+<img width="1000" alt="image" src="https://github.com/razmo63/genome_project/assets/80285099/ac9c4354-86e4-4fa6-8800-1c110f902f7a">
+
+
+## Assembly Quality Assessment 
+
+The Quast analysis provides insights into the quality and characteristics of the genome assembly before and after refinement with Pilon:
+
+**Before Pilon:**
+
+* Total number of contigs: 549
+* Total length of all contigs: 34,254,403 bp
+* Largest contig size: 1,601,773 bp
+* GC content: 31.01%
+* N50: 449,885 bp
+* N75: 70,891 bp
+* Number of contigs longer than 50,000 bp: 76
+
+**After Pilon (refined_assembly):**
+
+* Total number of contigs: 549
+* Total length of all contigs: 34,211,308 bp
+* Largest contig size: 1,598,448 bp
+* GC content: 30.99%
+* N50: 448,585 bp
+* N75: 70,868 bp
+* Number of contigs longer than 50,000 bp: 76
+
+Both before and after Pilon refinement, the assembly exhibits similar characteristics in terms of contig count, size distribution, and GC content. The N50 value, representing the contig length where half of the assembly length is contained in contigs of this size or larger, remained consistent before and after refinement. These results suggest that while Pilon refinement may not drastically alter assembly metrics, it likely contributes to minor improvements in contiguity and overall assembly quality.
+
+<img width="1400" alt="image" src="https://github.com/razmo63/genome_project/assets/80285099/6317a0c6-3270-454f-b1f3-c6dd2ea433fd">
