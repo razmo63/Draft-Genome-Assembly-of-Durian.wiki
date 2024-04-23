@@ -1,0 +1,34 @@
+## Draft Genome Assembly of Durian (Durio zibethinus)
+
+#### Purpose of the Study:
+The project aims to conduct a comprehensive genomic analysis of Durio zibethinus (Durian), a tropical fruit of significant economic importance. This includes preprocessing raw sequencing data, genome assembly, refinement, quality assessment, annotation, differential expression analysis. The primary objective is to elucidate the genetic basis of essential traits in Durian and gain insights into its evolutionary history and biological processes.
+
+#### Goals:
+* Preprocess raw sequencing data to ensure data quality.
+* Assemble the draft genome using both long and short sequencing reads.
+* Refine the assembly to correct errors and gaps.
+* Assess the quality of the assembled genome.
+* Annotate repetitive elements and predict protein-coding genes.
+* Conduct differential expression analysis to identify genes associated with specific traits.
+
+#### Before Starting:
+
+* Understand how to use Git/GitHub for version control.
+* Learn how to navigate and utilize Uppmax for computational analyses.
+* Familiarize myself with the format and quality of the data.
+* Read the documentation of each tool and learn how to use them effectively.
+
+#### Type of Sample:
+The sample consists of genomic DNA and RNA extracted from Durian tissues (fruit, aril, leaf, stem and root)
+
+#### Type of Data:
+The data include both long-read (PacBio) and short-read (Illumina) sequencing data for genome assembly, as well as RNA-seq data for transcriptome assembly and differential expression analysis.
+
+#### Time Frame:
+The project is estimated to be completed by the 23th of April, with specific time estimates provided for each analysis step. 
+
+<img width="900" alt="image" src="https://github.com/razmo63/genome_project/assets/80285099/6dc85203-838f-4b50-a08d-4174654657d2">
+
+
+
+<img width="600" alt="image" src="https://github.com/razmo63/genome_project/assets/80285099/1cffa291-e8f8-4ea4-adff-e9ae4663ac00">
