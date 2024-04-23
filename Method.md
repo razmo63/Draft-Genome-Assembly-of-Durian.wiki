@@ -117,7 +117,7 @@ These annotations provide valuable insights into the protein-coding genes presen
 
 By leveraging transcriptomic evidence from RNA-seq data, BRAKER enables accurate prediction and annotation of protein-coding genes in the Durian genome assembly. This comprehensive gene annotation lays the foundation for downstream analyses aimed at understanding gene function and evolutionary processes in Durian.
 
-## 7. Functional annotation with eggNOG-mapper ([eggNOG-mapper  tutorial](https://github.com/eggnogdb/eggnog-mapper/wiki/))
+## 8. Functional annotation with eggNOG-mapper ([eggNOG-mapper  tutorial](https://github.com/eggnogdb/eggnog-mapper/wiki/))
 
 
 ## 9. Differential Expression Analysis using HTSeq and DESeq2 ([HTSeq tutorial](https://htseq.readthedocs.io/en/release_0.9.1/count.html#count))
