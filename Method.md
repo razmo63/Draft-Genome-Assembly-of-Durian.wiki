@@ -118,7 +118,8 @@ These annotations provide valuable insights into the protein-coding genes presen
 By leveraging transcriptomic evidence from RNA-seq data, BRAKER enables accurate prediction and annotation of protein-coding genes in the Durian genome assembly. This comprehensive gene annotation lays the foundation for downstream analyses aimed at understanding gene function and evolutionary processes in Durian.
 
 ## 8. Functional annotation with eggNOG-mapper ([eggNOG-mapper  tutorial](https://github.com/eggnogdb/eggnog-mapper/wiki/))
-
+Functional annotation of predicted genes is crucial for understanding their biological roles and potential functions. In this step, eggNOG-mapper version 2.1.9 will be used to annotate the predicted genes based on their protein sequences.
+Input File: Protein sequences generated from the gene prediction step with BRAKER.
 
 ## 9. Differential Expression Analysis using HTSeq and DESeq2 ([HTSeq tutorial](https://htseq.readthedocs.io/en/release_0.9.1/count.html#count))
 Differential expression analysis is a crucial step in understanding the transcriptional dynamics of genes across different conditions or treatments. In this step, HTSeq and DESeq2 were employed to quantify gene expression levels and identify differentially expressed genes (DEGs) in Durian (Durio zibethinus) based on the RNA-seq data. Here's an improved method for conducting differential expression analysis:
