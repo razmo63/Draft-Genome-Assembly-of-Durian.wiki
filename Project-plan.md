@@ -27,7 +27,7 @@ The data include both long-read (PacBio) and short-read (Illumina) sequencing da
 #### Time Frame:
 The project is estimated to be completed by the 23th of April, with specific time estimates provided for each analysis step. 
 
-<img width="900" alt="image" src="https://github.com/razmo63/genome_project/assets/80285099/6dc85203-838f-4b50-a08d-4174654657d2">
+<img width="900" alt="image" src="https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/ea7bb3ea-adf0-4b68-89b2-41ee62472bf5">
 
 
 
