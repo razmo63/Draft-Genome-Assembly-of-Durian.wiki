@@ -46,4 +46,5 @@ After performing a variance-stabilizing transformation on the count data stored 
 
 ### 
 The heatmap depicted below illustrates the grouping of samples based on Spearman correlation. It showcases the cohesive clustering of samples according to Tissue, Organ, and Cultivar categories. This visualization offers insight into the relationships and associations between these factors within the dataset.
+As observed in the plot, Musang_king (MSK) samples from Leaf, Root, and Stem tissues cluster together, forming a distinct group. Conversely, Musang_king (MSK) samples from the Aril tissue are grouped with samples from Monthong (MT), which also originate from the Aril tissue. This clustering pattern highlights the distinct expression profiles of Musang_king samples across different tissue types, with an unexpected similarity between Aril samples of Musang_king and Monthong.
 ![Rplot03](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/c5b4c16b-bfb8-47f2-aa35-c54d0353abf4)
