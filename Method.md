@@ -89,7 +89,7 @@ The process involves two main steps:
  Next, each raw RNA-seq sample was aligned to the genome using STAR. This was done in a loop over all RNA-seq samples specified in RNAseq_samples. The alignment output was generated in BAM format and sorted by coordinate. 
 
 
-## 7. Gene Prediction and Annotation with BRAKER ([BRAKER  tutorial](https://github.com/Gaius-Augustus/BRAKER#running-braker))
+## 7. Gene Prediction and structural Annotation with BRAKER ([BRAKER  tutorial](https://github.com/Gaius-Augustus/BRAKER#running-braker))
 ### Utilizing Transcriptomic Evidence for Gene Prediction
 BRAKER (BRAyker & MAKer) is a powerful tool for gene prediction and annotation that primarily relies on transcriptomic evidence, specifically RNA-seq data, to identify protein-coding genes in a genome assembly. In this step, BRAKER version 2.1.1 was utilized to predict genes in the refined genome assembly scaffold_06 of Durian (Durio zibethinus). Here's an improved method:
 
@@ -111,15 +111,15 @@ Load the BRAKER module and execute the BRAKER pipeline (braker.pl) with appropri
 Utilize the indexed BAM files as input for BRAKER to incorporate transcriptomic evidence into the gene prediction process.
 Output Analysis:
 
-Once BRAKER completes gene prediction, analyze the output files to extract predicted gene annotations, including genomic coordinates, coding sequences (CDS), and protein sequences.
+Once BRAKER completes gene prediction, analyze the output files to extract predicted gene annotations, including genomic coordinates, gene_id,  coding sequences (CDS), and protein sequences.
 
 These annotations provide valuable insights into the protein-coding genes present in the Durian genome, facilitating further functional annotation and comparative genomics studies.
 
 By leveraging transcriptomic evidence from RNA-seq data, BRAKER enables accurate prediction and annotation of protein-coding genes in the Durian genome assembly. This comprehensive gene annotation lays the foundation for downstream analyses aimed at understanding gene function and evolutionary processes in Durian.
 
 ## 8. Functional annotation with eggNOG-mapper ([eggNOG-mapper  tutorial](https://github.com/eggnogdb/eggnog-mapper/wiki/))
-Functional annotation of predicted genes is crucial for understanding their biological roles and potential functions. In this step, eggNOG-mapper version 2.1.9 will be used to annotate the predicted genes based on their protein sequences.
-Input File: Protein sequences generated from the gene prediction step with BRAKER.
+Functional annotation of predicted genes is crucial for understanding their biological roles and potential functions. In this step, eggNOG-mapper version 2.1.9 was used to annotate the predicted genes based on their protein sequences.
+Input File: Protein sequences generated from the gene prediction step with BRAKER. also augustus.hints.gff was used to decorated the gff file for the htseq analysis. 
 
 ## 9. Differential Expression Analysis using HTSeq and DESeq2 ([HTSeq tutorial](https://htseq.readthedocs.io/en/release_0.9.1/count.html#count))
 Differential expression analysis is a crucial step in understanding the transcriptional dynamics of genes across different conditions or treatments. In this step, HTSeq and DESeq2 were employed to quantify gene expression levels and identify differentially expressed genes (DEGs) in Durian (Durio zibethinus) based on the RNA-seq data. Here's an improved method for conducting differential expression analysis:
@@ -129,9 +129,9 @@ Specify the path to the directory containing aligned RNA-seq BAM files for each 
 Define the sample names and construct a list of BAM files corresponding to each sample for streamlined analysis.
 
 #### Gene Annotation File:
-Provide the path to the gene annotation file (GTF format) generated from the gene prediction step using BRAKER. This file contains genomic coordinates of predicted genes and their corresponding features.
-HTSeq-count Execution:
+Provide the path to the gene annotation file (GTF or GFF format) generated from the gene prediction step using BRAKER. This file contains the genomic coordinates of predicted genes and their corresponding features.
 
+HTSeq-count Execution:
 Execute HTSeq-count with appropriate parameters to count the number of reads aligned to each gene feature in the genome. Use the BAM files and the gene annotation file as input for HTSeq-count.
 
 Specify options such as input format, read assignment strategy, feature type, and parallelization for efficient processing of read counts.
