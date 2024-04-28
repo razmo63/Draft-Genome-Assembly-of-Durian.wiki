@@ -36,3 +36,10 @@ The Quast analysis provides insights into the quality and characteristics of the
 Both before and after Pilon refinement, the assembly exhibits similar characteristics in terms of contig count, size distribution, and GC content. The N50 value, representing the contig length where half of the assembly length is contained in contigs of this size or larger, remained consistent before and after refinement. These results suggest that while Pilon refinement may not drastically alter assembly metrics, it likely contributes to minor improvements in contiguity and overall assembly quality.
 
 <img width="1400" alt="image" src="https://github.com/razmo63/genome_project/assets/80285099/6317a0c6-3270-454f-b1f3-c6dd2ea433fd">
+
+
+## Differential Expression Analysis
+
+After performing a variance-stabilizing transformation on the count data stored in a DESeqDataSet for unbiased comparisons of samples, as the plot below shows, the data are not normally distributed. Therefore, for the correlation plot, the Spearman method was used.
+
+![Rplot04](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/4e8da3e7-90ea-4bea-af5a-642d09eef85b)
