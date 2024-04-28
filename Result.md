@@ -50,7 +50,7 @@ As observed in the plot, Musang_king (MSK) samples from Leaf, Root, and Stem tis
 ![Rplot03](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/c5b4c16b-bfb8-47f2-aa35-c54d0353abf4)
 
 ### Heatmap
-Heatmap Illustrating Differential Gene Expression Patterns Between Fruit and Non-Fruit
+Heatmap Illustrating Differential Gene Expression Patterns Between Fruit and Non-Fruit and Cultivar and 
 
 ![Rplot01](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/cd028299-0b1a-40ee-b539-88455c97fc52)
 
