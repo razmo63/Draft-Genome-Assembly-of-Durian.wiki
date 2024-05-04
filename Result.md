@@ -59,6 +59,10 @@ In the PCA plot, PC1, which accounts for most of the variance (73%), appears to 
  
 ![image](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/75381af7-abd0-49d7-8c02-ccd01fecd1d8)
 
+### MA-plot
+These figure panels illustrates how log2 fold change varies with the mean of normalized counts. data Points with the adjusted p value < 0.1 are colored blue.
+![Rplot05](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/7c951fda-0d2e-43af-9dbe-743f4436ebb0)
+
 
 ### volcano plots
 This plot illustrates the result of the differential gene expression analysis as a volcano plot for the Cultivar_Monthong vs Musang_King comparison. The up and down regulated genes in the Monthong cultivar are color-coded as red and blue respectively. the labeled genes are those with log2FC > 3 and  adjusted p-value < 1e-3.
