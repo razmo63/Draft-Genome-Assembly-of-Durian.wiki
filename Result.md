@@ -4,6 +4,8 @@ After conducting quality assessment using FastQC on the raw RNA-seq data for sam
 
 The improvement in per base sequence quality, indicated by a shift towards higher quality scores, is evident in the FastQC report after trimming. This enhancement is visually represented by a transition of the quality score distribution plot from red (indicating poor quality) to green (indicating good quality) across the majority of bases. This shift towards higher quality scores reflects the successful removal of low-quality regions and adapter sequences during the trimming process, thereby enhancing the overall quality and reliability of the RNA-seq data.
 
+The sequence content across all bases plots show nucleotide positional distributions in reads. It is expected that the four nucleotides occur randomly at equal proportions for any given position, resulting in an almost equal distribution for the four nucleotides across the positions. however here we observed some positional biases for certain nucleotides either before or after trimming.for example, in positions 7 and 67, T is overrepresented and in positions 30 and 72, C is underrepresented. 
+
 **RNAseq (SRR6040095_scaffold_06)**
 
 <img width="1000" alt="image" src="https://github.com/razmo63/genome_project/assets/80285099/ac9c4354-86e4-4fa6-8800-1c110f902f7a">
