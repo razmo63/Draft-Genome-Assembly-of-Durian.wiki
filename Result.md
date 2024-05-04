@@ -59,6 +59,7 @@ Heatmap Illustrating Differential Gene Expression Patterns Between Fruit and Non
 
 ### volcano plots
 ![Rplot06](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/d3d07968-a87a-4831-bdbb-388b26a0d10b) 
+
 ![Rplot](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/9fb4fcc8-b2d7-4098-8510-732bde899bf1)
 
  
