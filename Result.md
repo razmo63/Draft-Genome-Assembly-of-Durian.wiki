@@ -62,7 +62,7 @@ In the PCA plot, PC1, which accounts for most of the variance (73%), appears to 
 ![image](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/75381af7-abd0-49d7-8c02-ccd01fecd1d8)
 
 ### Heatmap
-This heatmap is based on the top 30 log2FC DEGs up-regulated in fruit vs non-fruit. it shows how samples from the two different tissues of origin are separated and form distinct blocks based the selected differentially expressed genes. Upon closer inspection, gene "3062_g" seems to be also cultivar-specific, with very high expression in MSK fruit. This gene is described as "Inositol phosphate kinase with a broad substrate specificity", according to eggnog functional annotation. and this kinase seems to play a vast range of roles in Inositol signalling pathways in plants as well as animals. 
+This heatmap is based on the top 30 log2FC DEGs up-regulated in fruit vs non-fruit. it shows how samples from the two different tissues of origin are separated and form distinct blocks based the selected differentially expressed genes. Upon closer inspection, gene "3062_g" seems to be also cultivar-specific, with very high expression in MSK fruit. This gene is described as "Inositol phosphate kinase with a broad substrate specificity", according to eggNOG functional annotation. and this kinase seems to play a vast range of roles in Inositol signalling pathways in plants as well as animals. 
 
 ![Rplot07](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/b29e5887-8211-4af3-b5d4-8e687197ca4d)
 
