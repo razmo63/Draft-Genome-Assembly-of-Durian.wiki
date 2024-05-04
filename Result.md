@@ -55,6 +55,8 @@ Heatmap Illustrating Differential Gene Expression Patterns Between Fruit and Non
 ![Rplot01](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/cd028299-0b1a-40ee-b539-88455c97fc52)
 
 ### PCA plot
+In the PCA plot, PC1, which accounts for most of the variance (73%), appears to separate samples based on fruit vs. non-fruit categories. However, in the case of Musang King, there were two samples from Aril. One of these samples clustered closely with other fruits, while the other sample was positioned closer to the fruits but notably different. The difference lies in the positioning; the rest of the fruits or clusters together on the right side (bottom) of the plot, whereas the other sample is plotted almost in the middle to the right and above the plot. PC2, which explains only 10% of the variance, mainly shows variation between non-fruit samples, particularly those sampled from the Musang King species.
+ 
 ![Rplot02](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/80effd65-0342-4611-8fc1-2d1ea1d62eb0)
 
 ### volcano plots
