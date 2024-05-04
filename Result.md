@@ -61,6 +61,11 @@ In the PCA plot, PC1, which accounts for most of the variance (73%), appears to 
  
 ![image](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/75381af7-abd0-49d7-8c02-ccd01fecd1d8)
 
+### Heatmap
+This heatmap is based on the top 30 log2FC DEGs up-regulated in fruit vs non-fruit. it shows how samples from the two different tissues of origin are separated and form distinct blocks based the selected differentially expressed genes. upon closer inspection, gene "3062_g" seems to be also cultivar-specific with very high expression in MSK fruit.  
+
+![Rplot07](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/b29e5887-8211-4af3-b5d4-8e687197ca4d)
+
 ### MA-plot
 These figure panels illustrates how log2 fold change varies with the mean of normalized counts. data Points with the adjusted p value < 0.1 are colored blue.
 ![Rplot05](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/7c951fda-0d2e-43af-9dbe-743f4436ebb0)
