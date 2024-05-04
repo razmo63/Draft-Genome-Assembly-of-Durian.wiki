@@ -61,8 +61,10 @@ In the PCA plot, PC1, which accounts for most of the variance (73%), appears to 
 
 
 ### volcano plots
+The first plot illustrates the result of the differential gene expression analysis as a volcano plot for the Cultivar_Monthong_vs_Musang_King comparison. The up and down regulated genes in the Monthong cultivar are color-coded as red and blue respectively. the labeled genes are those with log2FC > 3 and  adjusted p-value < 0.001
 ![Rplot06](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/d3d07968-a87a-4831-bdbb-388b26a0d10b) 
 
+The first plot illustrates the result of the differential gene expression analysis as a volcano plot for the Cultivar_Monthong_vs_Musang_King comparison. The up and down regulated genes in the Monthong cultivar are color-coded as red and blue respectively. the labeled genes are those with log2FC > 3 and  adjusted p-value < 0.001
 ![Rplot](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/9fb4fcc8-b2d7-4098-8510-732bde899bf1)
 
  
