@@ -42,7 +42,7 @@ Both before and after Pilon refinement, the assembly exhibits similar characteri
 
 ## Differential Expression Analysis
 
-After performing a variance-stabilizing transformation on the count data stored in a DESeqDataSet for unbiased comparisons of samples, as the plot below shows, the data are not normally distributed. Therefore, for the correlation plot, the Spearman method was used.
+After performing a regularized log transformation, using rlog() on the count data stored in a DESeqDataSet for unbiased comparisons of samples, as the plot below shows, the data are not normally distributed. Therefore, for the correlation plot, the Spearman method was used.
 
 ![Rplot04](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/4e8da3e7-90ea-4bea-af5a-642d09eef85b)
 
