@@ -74,10 +74,10 @@ These figure panels illustrates how log2 fold change varies with the mean of nor
 ### volcano plots
 This plot illustrates the result of the differential gene expression analysis as a volcano plot for the Cultivar_Monthong vs Musang_King comparison. The up and down regulated genes in the Monthong cultivar are color-coded as red and blue respectively. the labeled genes are those with log2FC > 3 and  adjusted p-value < 1e-3.
 
-![Rplot06](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/d3d07968-a87a-4831-bdbb-388b26a0d10b) 
+![Rplot04](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/bcd5bea2-fa2b-4848-8e70-1d0aade7c6bd) 
 
 This plot illustrates the result of the differential gene expression analysis as a volcano plot for the Organ_fruit vs non_fruit comparison. The up and down regulated genes in the fruit tissue are color-coded as red and blue respectively. the labeled genes are those with log2FC > 5 and  adjusted p-value <  1e-10.
 
-![Rplot](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/9fb4fcc8-b2d7-4098-8510-732bde899bf1)
+![Rplot05](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/074429a7-a980-4ff0-a4d7-cdea58884a86)
 
  
