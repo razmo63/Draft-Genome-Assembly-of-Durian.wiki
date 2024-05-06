@@ -54,7 +54,7 @@ As observed in the plot, Musang_king (MSK) samples from Leaf, Root, and Stem tis
 ### Heatmap
 Heatmap Illustrating how samples cluster based on the transformed values of the top 20 normalized read counts.  
 
-![Rplot01](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/cd028299-0b1a-40ee-b539-88455c97fc52)
+![image](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/55c25413-d066-4716-a26b-1fba2e40880f)
 
 ### PCA plot
 In the PCA plot, PC1, which accounts for most of the variance (73%), appears to separate samples based on the tissue of the origion (fruit vs. non-fruit) categories. However, in the case of Musang King, there were two samples from Aril. One of these samples clustered closely with other fruits, while the other sample was positioned closer to the fruits than non-fruits; however, its position can be indicative of an outlier. PC2, which explains only 10% of the variance, mainly shows variation between non-fruit samples.
