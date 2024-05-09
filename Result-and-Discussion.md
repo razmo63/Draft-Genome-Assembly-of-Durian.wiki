@@ -80,4 +80,13 @@ This plot illustrates the result of the differential gene expression analysis as
 
 ![Rplot05](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/074429a7-a980-4ff0-a4d7-cdea58884a86)
 
- 
+
+### Discussion
+
+The quality assessment of sample SRR6040095_scaffold_06's raw RNA-seq data revealed significant improvements post-trimming with Trimmomatic, as indicated by the second FastQC analysis. The shift towards higher quality scores, represented by a transition from red to green in the quality score distribution plot, reflects the successful removal of low-quality regions and adapter sequences. However, despite these improvements, some positional biases for certain nucleotides persisted even after trimming, suggesting potential underlying factors influencing sequence content.
+
+Regarding genome assembly, both before and after refinement with Pilon, the assembly exhibited similar characteristics in terms of contig count, size distribution, and GC content. While the N50 value saw a slight reduction post-refinement, suggesting minor improvements in contiguity, the overall impact on assembly metrics was not substantial. These findings indicate that while Pilon refinement contributes to minor enhancements, it may not drastically alter assembly quality.
+
+In the differential expression analysis, despite applying regularized log transformation for unbiased comparisons and utilizing Spearman correlation for non-normally distributed data, distinct clustering patterns emerged based on tissue, organ, and cultivar categories. Particularly noteworthy was the cohesive clustering of Musang_king samples across different tissues, with an intriguing similarity observed between Aril samples of Musang_king and Monthong. This suggests distinct expression profiles across tissue types, emphasizing the need for further investigation into tissue-specific gene expression patterns.
+
+However, it's essential to note limitations encountered during the project. Despite multiple attempts with tools like Braker for gene annotation, pathways related to sulfur, ethylene, and lipids were not identified. This could be attributed to various factors such as the quality of raw data, RNA, and DNA sequences used, or potential challenges during the annotation step. Future efforts may benefit from refining data quality and exploring alternative annotation strategies to address these limitations effectively.
