@@ -113,13 +113,11 @@ Output Analysis:
 
 Once BRAKER completes gene prediction, analyze the output files to extract predicted gene annotations, including genomic coordinates, gene_id,  coding sequences (CDS), and protein sequences.
 
-These annotations provide valuable insights into the protein-coding genes present in the Durian genome, facilitating further functional annotation and comparative genomics studies.
-
-By leveraging transcriptomic evidence from RNA-seq data, BRAKER enables accurate prediction and annotation of protein-coding genes in the Durian genome assembly. This comprehensive gene annotation lays the foundation for downstream analyses aimed at understanding gene function and evolutionary processes in Durian.
+Unfortunately, the output from BRAKER wasn't as satisfactory as expected, as it failed to include the gene names as intended
 
 ## 8. Functional annotation with eggNOG-mapper ([eggNOG-mapper  tutorial](https://github.com/eggnogdb/eggnog-mapper/wiki/))
-Functional annotation of predicted genes is crucial for understanding their biological roles and potential functions. In this step, eggNOG-mapper version 2.1.9 was used to annotate the predicted genes based on their protein sequences.
-Input File: Protein sequences generated from the gene prediction step with BRAKER. also augustus.hints.gff was used to decorated the gff file for the htseq analysis. 
+
+Since BRAKER did not provide any gene names, functional annotation of predicted genes becomes crucial for understanding their biological roles and potential functions. In this step, eggNOG-mapper version 2.1.9 was utilized to annotate the predicted genes based on their protein sequences. The input file consisted of protein sequences generated from the gene prediction step with BRAKER. Additionally, augustus.hints.gff was used to decorate the GFF file for the subsequent HTSeq analysis. However, surprisingly, eggNOG did not provide gene names either, offering only protein family annotations for some genes.
 
 ## 9. Differential Expression Analysis using HTSeq and DESeq2 ([HTSeq tutorial](https://htseq.readthedocs.io/en/release_0.9.1/count.html#count))
 Differential expression analysis is a crucial step in understanding the transcriptional dynamics of genes across different conditions or treatments. In this step, HTSeq and DESeq2 were employed to quantify gene expression levels and identify differentially expressed genes (DEGs) in Durian (Durio zibethinus) based on the RNA-seq data. Here's an improved method for conducting differential expression analysis:
