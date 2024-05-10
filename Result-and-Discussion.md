@@ -39,6 +39,10 @@ Both before and after Pilon refinement, the assembly exhibits similar characteri
 
 <img width="1600" alt="image" src="https://github.com/razmo63/genome_project/assets/80285099/6317a0c6-3270-454f-b1f3-c6dd2ea433fd">
 
+## Visualizing RNA-Seq Alignments: Quality Control in the IGV Browser
+<img width="720" alt="image" src="https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/dafccbbb-e8e4-449f-b558-6dcc71f16ee8">
+
+<img width="721" alt="image" src="https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/95942ecf-df28-4021-a8d5-5df7c58e6cd3">
 
 ## Differential Expression Analysis
 
