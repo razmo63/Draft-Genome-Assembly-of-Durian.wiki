@@ -43,7 +43,7 @@ Both before and after Pilon refinement, the assembly exhibits similar characteri
 
 The alignment of RNA-seq reads to chromosome 6, guided by the reference obtained from PacBio sequencing output, unveils varying patterns of read mapping across different samples. While some samples exhibit robust read coverage throughout chromosome 6, others reveal regions with no mapped reads. This disparity suggests potential challenges in the sequencing and mapping process, possibly influenced by factors such as RNA quality, library preparation issues, sequencing depth, and biological variability.
 
-<img width="1400" alt="image" src="https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/dafccbbb-e8e4-449f-b558-6dcc71f16ee8">
+<img width="1792" alt="Screenshot 2024-05-10 at 12 52 59" src="https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/131d2f18-a68e-463e-9031-a453da2bdc27">
 
 <img width="1400" alt="image" src="https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/95942ecf-df28-4021-a8d5-5df7c58e6cd3">
 
