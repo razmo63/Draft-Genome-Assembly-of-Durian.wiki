@@ -45,6 +45,7 @@ The alignment of RNA-seq reads to chromosome 6, guided by the reference obtained
 
 <img width="1792" alt="Screenshot 2024-05-10 at 12 52 59" src="https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/131d2f18-a68e-463e-9031-a453da2bdc27">
 
+
 <img width="1400" alt="image" src="https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/95942ecf-df28-4021-a8d5-5df7c58e6cd3">
 
 
