@@ -40,9 +40,12 @@ Both before and after Pilon refinement, the assembly exhibits similar characteri
 <img width="1600" alt="image" src="https://github.com/razmo63/genome_project/assets/80285099/6317a0c6-3270-454f-b1f3-c6dd2ea433fd">
 
 ## Visualizing RNA-Seq Alignments: Quality Control in the IGV Browser
+
+The alignment of RNA-seq reads to chromosome 6, guided by the reference obtained from PacBio sequencing output, unveils varying patterns of read mapping across different samples. While some samples exhibit robust read coverage throughout chromosome 6, others reveal regions with no mapped reads. This disparity suggests potential challenges in the sequencing and mapping process, possibly influenced by factors such as RNA quality, library preparation issues, sequencing depth, and biological variability.
 <img width="720" alt="image" src="https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/dafccbbb-e8e4-449f-b558-6dcc71f16ee8">
 
 <img width="721" alt="image" src="https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/95942ecf-df28-4021-a8d5-5df7c58e6cd3">
+
 
 ## Differential Expression Analysis
 
@@ -90,6 +93,8 @@ This plot illustrates the result of the differential gene expression analysis as
 The quality assessment of sample SRR6040095_scaffold_06's raw RNA-seq data revealed significant improvements post-trimming with Trimmomatic, as indicated by the second FastQC analysis. The shift towards higher quality scores, represented by a transition from red to green in the quality score distribution plot, reflects the successful removal of low-quality regions and adapter sequences. However, despite these improvements, some positional biases for certain nucleotides persisted even after trimming, suggesting potential underlying factors influencing sequence content.
 
 Regarding genome assembly, both before and after refinement with Pilon, the assembly exhibited similar characteristics in terms of contig count, size distribution, and GC content. While the N50 value saw a slight reduction post-refinement, suggesting minor improvements in contiguity, the overall impact on assembly metrics was not substantial. These findings indicate that while Pilon refinement contributes to minor enhancements, it may not drastically alter assembly quality.
+
+The absence of mapped reads in certain samples may stem from multiple factors. Poor RNA quality, attributable to degradation during sample handling or storage, may lead to inadequate sequencing success, resulting in regions with no mapped reads. Similarly, errors or inefficiencies during library preparation, such as insufficient RNA input or PCR amplification biases, might contribute to reduced mapping efficiency in some samples.Biological factors, such as tissue-specific gene expression or experimental treatments, can influence transcript abundance and mapping efficiency. Differences in gene expression between samples may result in varying read mapping patterns across the genome.
 
 In the differential expression analysis, despite applying regularized log transformation for unbiased comparisons and utilizing Spearman correlation for non-normally distributed data, distinct clustering patterns emerged based on tissue, organ, and cultivar categories. Particularly noteworthy was the cohesive clustering of Musang_king samples across different tissues, with an intriguing similarity observed between Aril samples of Musang_king and Monthong. This suggests distinct expression profiles across tissue types, emphasizing the need for further investigation into tissue-specific gene expression patterns.
 
