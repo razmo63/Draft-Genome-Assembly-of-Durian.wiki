@@ -35,4 +35,4 @@ The project is estimated to be completed by the 23th of April, with specific tim
 
 
 ### Refrence:
-![image](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/0635a555-f5f0-411d-98d0-124adf5710d1)
+Teh, B. T., Lim, K., Yong, C. H., Ng, C. C. Y., Rao, S. R., Rajasegaran, V., Lim, W. K., Ong, C. K., Chan, K., Cheng, V. K. Y., Soh, P. S., Swarup, S., Rozen, S. G., Nagarajan, N., & Tan, P. (2017). The draft genome of tropical fruit durian (Durio zibethinus). Nature Genetics, 49(11). https://doi.org/10.1038/ng.3972
