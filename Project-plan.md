@@ -1,7 +1,7 @@
 ## Draft Genome Assembly of Durian (Durio zibethinus)
 
 #### Purpose of the Study:
-a subset of the genome, specifically chromosome 6, of Durio zibethinus (Durian), a tropical fruit of significant economic importance. This includes preprocessing raw sequencing data, genome assembly, refinement, quality assessment, annotation, and differential expression analysis. The primary objective is to elucidate the genetic basis of essential traits in Durian and gain insights into its evolutionary history and biological processes (Teh et al., 2017).
+The project aims to conduct a comprehensive genomic analysis of a subset of the genome, specifically chromosome 6, of Durio zibethinus (Durian), a tropical fruit of significant economic importance. This includes preprocessing raw sequencing data, genome assembly, refinement, quality assessment, annotation, and differential expression analysis. The primary objective is to elucidate the genetic basis of essential traits in Durian and gain insights into its evolutionary history and biological processes (Teh et al., 2017).
 
 #### Goals:
 * Preprocess raw sequencing data to ensure data quality.
