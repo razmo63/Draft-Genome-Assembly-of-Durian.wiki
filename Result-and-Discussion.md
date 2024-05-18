@@ -71,7 +71,15 @@ In the PCA plot, PC1, which accounts for most of the variance (73%), appears to 
 ![image](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/75381af7-abd0-49d7-8c02-ccd01fecd1d8)
 
 ### Heatmap
-This heatmap is based on the top 30 log2FC DEGs up-regulated in fruit vs non-fruit. it shows how samples from the two different tissues of origin are separated and form distinct blocks based the selected differentially expressed genes. Upon closer inspection, gene "IPK" seems to be also cultivar-specific, with very high expression in MSK fruit. This gene is described as "Inositol phosphate kinase with a broad substrate specificity", according to eggNOG functional annotation. and this kinase seems to play a vast range of roles in Inositol signalling pathways in plants as well as animals. 
+This heatmap is based on the top 30 log2FC DEGs up-regulated in fruit vs non-fruit. it shows how samples from the two different tissues of origin are separated and form distinct blocks based the selected differentially expressed genes. Upon closer inspection: 
+#### Gene "IPK" (Inositol Phosphate Kinase):
+The gene "IPK" encodes Inositol Phosphate Kinase, which is known for its cultivar-specific expression, with notably high levels in MSK fruit. This kinase exhibits broad substrate specificity and plays a significant role in a variety of Inositol signaling pathways in both plants and animals.
+
+#### APO RNA-binding Domain:
+The APO RNA-binding domain functions primarily as an RNA-binding entity, characterized by conserved cysteine and histidine residues. This domain is structurally similar to zinc fingers and has the ability to bind zinc. An example of its function is seen in APO1, which is involved in the splicing of chloroplast group II introns, highlighting its role as a plant-specific, zinc-dependent RNA-binding domain.
+
+#### DUF296.3: Plant and Prokaryote Conserved (PPC/DUF296) Domain:
+The DUF296.3 domain is a conserved feature within the AHL plant transcription factor family. This domain is crucial for nuclear localization and facilitates interactions with other transcription factors. It is particularly significant in the context of drought stress response, an area of considerable economic and agricultural importance.
 
 ![Rplot03](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/5e5465be-4d52-4afe-81da-a7de9d3cd7c5)
 
