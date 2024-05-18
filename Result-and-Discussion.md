@@ -71,9 +71,10 @@ In the PCA plot, PC1, which accounts for most of the variance (73%), appears to 
 ![image](https://github.com/razmo63/Draft-Genome-Assembly-of-Durian/assets/80285099/75381af7-abd0-49d7-8c02-ccd01fecd1d8)
 
 ### Heatmap
-This heatmap is based on the top 30 log2FC DEGs up-regulated in fruit vs non-fruit. it shows how samples from the two different tissues of origin are separated and form distinct blocks based the selected differentially expressed genes. Upon closer inspection: 
+This heatmap is based on the top 30 log2FC DEGs up-regulated in fruit vs non-fruit. it shows how samples from the two different tissues of origin are separated and form distinct blocks based the selected differentially expressed genes. These genes are highly expressed in fruit compared to non-fruit.
+
 #### Gene "IPK" (Inositol Phosphate Kinase):
-The gene "IPK" encodes Inositol Phosphate Kinase, which is known for its cultivar-specific expression, with notably high levels in MSK fruit. This kinase exhibits broad substrate specificity and plays a significant role in a variety of Inositol signaling pathways in both plants and animals.
+The gene "IPK" encodes Inositol Phosphate Kinase and appears to be cultivar-specific, with notably high levels of expression in MSK fruit. This kinase exhibits broad substrate specificity and plays a significant role in a variety of Inositol signaling pathways in both plants and animals.
 
 #### APO RNA-binding Domain:
 The APO RNA-binding domain functions primarily as an RNA-binding entity, characterized by conserved cysteine and histidine residues. This domain is structurally similar to zinc fingers and has the ability to bind zinc. An example of its function is seen in APO1, which is involved in the splicing of chloroplast group II introns, highlighting its role as a plant-specific, zinc-dependent RNA-binding domain.
